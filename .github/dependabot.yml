@@ -12,6 +12,8 @@ updates:
     labels:
       - "github-actions"
       - "dependencies"
+    cooldown:
+      default-days: 7
 
   # Maintain dependencies for Terraform
   - package-ecosystem: "terraform"
